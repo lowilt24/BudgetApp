@@ -30,4 +30,19 @@ class TransactionViewModel {
         
         return total
     }
+    
+    var totalIncome: Double {
+        let income = transactions.filter{ transaction in
+            transaction.type == .income
+        }
+        let total = income.reduce(0){
+            total, transaction in total + transaction.amount
+        }
+        
+        return total
+    }
+    
+    var balance: Double {
+        return totalIncome - totalExpenses
+    }
 }
