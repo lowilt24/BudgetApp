@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+		00152E712FD69A9B0039193C /* TransactionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionViewModel.swift; sourceTree = "<group>"; };
+		002ABFDF2FC8224000957768 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		002ABFE02FC8224E00957768 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		002ABFE12FC8226000957768 /* Budget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Budget.swift; sourceTree = "<group>"; };
+		002ABFE22FC8226B00957768 /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
 		00EAAA652FC81F5000B700F4 /* BudgetApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BudgetApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -29,9 +34,41 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		002ABFDB2FC821E100957768 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		002ABFDC2FC821EB00957768 /* Budget */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Budget;
+			sourceTree = "<group>";
+		};
+		002ABFDD2FC821F700957768 /* Goals */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Goals;
+			sourceTree = "<group>";
+		};
+		002ABFDE2FC821FF00957768 /* Analysis */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Analysis;
+			sourceTree = "<group>";
+		};
 		00EAAA5C2FC81F5000B700F4 = {
 			isa = PBXGroup;
 			children = (
+				00EAAA802FC8200F00B700F4 /* Data */,
+				00EAAA7F2FC81FE700B700F4 /* ViewModels */,
+				00EAAA762FC81FB800B700F4 /* Views */,
+				00EAAA752FC81F9D00B700F4 /* Models */,
 				00EAAA672FC81F5000B700F4 /* BudgetApp */,
 				00EAAA662FC81F5000B700F4 /* Products */,
 			);
@@ -43,6 +80,43 @@
 				00EAAA652FC81F5000B700F4 /* BudgetApp.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		00EAAA752FC81F9D00B700F4 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				002ABFE22FC8226B00957768 /* Goal.swift */,
+				002ABFE12FC8226000957768 /* Budget.swift */,
+				002ABFE02FC8224E00957768 /* Transaction.swift */,
+				002ABFDF2FC8224000957768 /* Category.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		00EAAA762FC81FB800B700F4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				002ABFDE2FC821FF00957768 /* Analysis */,
+				002ABFDD2FC821F700957768 /* Goals */,
+				002ABFDC2FC821EB00957768 /* Budget */,
+				002ABFDB2FC821E100957768 /* Home */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		00EAAA7F2FC81FE700B700F4 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				00152E712FD69A9B0039193C /* TransactionViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		00EAAA802FC8200F00B700F4 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Data;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -261,6 +335,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -293,6 +368,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
