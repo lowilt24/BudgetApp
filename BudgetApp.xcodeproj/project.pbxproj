@@ -6,12 +6,24 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		000B9A662FD79EDE00B67802 /* TransactionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000B9A652FD79EDE00B67802 /* TransactionListView.swift */; };
+		000B9A672FD7A04800B67802 /* TransactionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00152E712FD69A9B0039193C /* TransactionViewModel.swift */; };
+		000B9A682FD7A0B800B67802 /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002ABFE22FC8226B00957768 /* Goal.swift */; };
+		000B9A692FD7A0BE00B67802 /* Budget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002ABFE12FC8226000957768 /* Budget.swift */; };
+		000B9A6A2FD7A0C500B67802 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002ABFE02FC8224E00957768 /* Transaction.swift */; };
+		000B9A6B2FD7A0CA00B67802 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 002ABFDF2FC8224000957768 /* Category.swift */; };
+		0052E2EE2FD7B9D500BEB7CF /* AddTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0052E2ED2FD7B9D500BEB7CF /* AddTransactionView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		000B9A652FD79EDE00B67802 /* TransactionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionListView.swift; sourceTree = "<group>"; };
 		00152E712FD69A9B0039193C /* TransactionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TransactionViewModel.swift; sourceTree = "<group>"; };
 		002ABFDF2FC8224000957768 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
 		002ABFE02FC8224E00957768 /* Transaction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
 		002ABFE12FC8226000957768 /* Budget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Budget.swift; sourceTree = "<group>"; };
 		002ABFE22FC8226B00957768 /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
+		0052E2ED2FD7B9D500BEB7CF /* AddTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTransactionView.swift; sourceTree = "<group>"; };
 		00EAAA652FC81F5000B700F4 /* BudgetApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BudgetApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -37,6 +49,8 @@
 		002ABFDB2FC821E100957768 /* Home */ = {
 			isa = PBXGroup;
 			children = (
+				000B9A652FD79EDE00B67802 /* TransactionListView.swift */,
+				0052E2ED2FD7B9D500BEB7CF /* AddTransactionView.swift */,
 			);
 			path = Home;
 			sourceTree = "<group>";
@@ -193,6 +207,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				000B9A662FD79EDE00B67802 /* TransactionListView.swift in Sources */,
+				000B9A6A2FD7A0C500B67802 /* Transaction.swift in Sources */,
+				000B9A6B2FD7A0CA00B67802 /* Category.swift in Sources */,
+				000B9A682FD7A0B800B67802 /* Goal.swift in Sources */,
+				000B9A692FD7A0BE00B67802 /* Budget.swift in Sources */,
+				000B9A672FD7A04800B67802 /* TransactionViewModel.swift in Sources */,
+				0052E2EE2FD7B9D500BEB7CF /* AddTransactionView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

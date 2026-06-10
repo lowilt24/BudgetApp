@@ -4,6 +4,7 @@
 //
 //  Created by Louis Wiltshire on 05/28/26.
 //
+import Foundation
 
 enum TransactionType {
     case income
