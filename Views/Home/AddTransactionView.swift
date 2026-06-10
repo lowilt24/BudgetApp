@@ -8,11 +8,30 @@
 import SwiftUI
 
 struct AddTransactionView: View {
+    var viewModel: TransactionViewModel
+    @State private var type: TransactionType = .expense
+    @State private var amount: String = ""
+    @State private var category: String = ""
+    @State private var description: String = ""
+    @Environment(\.dismiss) private var dismiss
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        Form {
+            Picker("Type", selection: $type){
+                Text("income").tag(TransactionType.income)
+                Text("expense").tag(TransactionType.expense)
+            }.pickerStyle(.segmented)
+            TextField("Amount", text: $amount).keyboardType(.decimalPad)
+            TextField("Category", text: $category)
+            TextField("Description", text: $description)
+            Button("Save"){
+                let amountValue = Double(amount) ?? 0
+                viewModel.addTransaction(type: type, amount: amountValue, category: category, description: description)
+                dismiss()
+            }
+        }
     }
 }
 
 #Preview {
-    AddTransactionView()
+    AddTransactionView(viewModel: TransactionViewModel())
 }

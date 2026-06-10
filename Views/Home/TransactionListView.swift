@@ -9,33 +9,34 @@ import SwiftUI
 
 struct TransactionListView: View {
     var viewModel: TransactionViewModel
+    @State private var showingAddSheet = false
     var body: some View {
-        VStack {
-            VStack{
-                Text("Balance")
-                Text(viewModel.balance, format: .currency(code: "USD")).font(.largeTitle).bold()
-            }
-            List {
-                ForEach(viewModel.transactions) { transaction in
-                    HStack {
-                        Text(transaction.type == .expense ? "Expense" : "Income")
-                        Text(transaction.description)
-                        Text(transaction.amount, format: .currency(code: "USD"))
+        
+        NavigationStack{
+            VStack {
+                VStack{
+                    Text("Balance")
+                    Text(viewModel.balance, format: .currency(code: "USD")).font(.largeTitle).bold()
+                }
+                List {
+                    ForEach(viewModel.transactions) { transaction in
+                        HStack {
+                            Text(transaction.type == .expense ? "Expense" : "Income")
+                            Text(transaction.description)
+                            Text(transaction.amount, format: .currency(code: "USD"))
+                        }
                     }
                 }
-            }
-        }
-        List {
-            ForEach(viewModel.transactions) { transaction in
-                HStack {
-                    Text(transaction.type == .expense ? "Expense" : "Income")
-                    Text(transaction.description)
-                    Text(transaction.amount, format: .currency(code: "USD"))
+            }.toolbar {
+                Button{
+                    showingAddSheet = true
+                } label: {
+                    Image(systemName: "plus")
                 }
+            }.sheet(isPresented: $showingAddSheet){
+                AddTransactionView(viewModel: viewModel)
             }
         }
-        
-        
     }
 }
 
